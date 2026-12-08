@@ -3,7 +3,7 @@
    সেখান থেকে মানগুলো কপি করে নিচে বসান। */
 window.FIREBASE_CONFIG = {
   apiKey: "AIzaSyCU6O4SN3BFlaQzuLUl-LyfwquMZRdxbcs",
-  authDomain: "arbjs-prostuti.firebaseapp.com",
+  authDomain: "barbjs-prostuti.firebaseapp.com",
   projectId: "barbjs-prostuti",
   storageBucket: "barbjs-prostuti.firebasestorage.app",
   messagingSenderId: "1004839575261",
